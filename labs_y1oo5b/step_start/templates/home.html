@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">    <!-- UTF-8이어야 한글이 안 깨짐 -->
+    <title>Y1OO5B 메모 앱</title>    <!-- 브라우저 탭에 나오는 제목 -->
+</head>
+<body>
+    <h1>Y1OO5B 앱에 오신 걸 환영합니다!</h1>
+    <p>FastAPI로 만든 나의 첫 번째 웹 앱입니다.</p>    <!-- 고치고 새로고침만 해도 바뀜. 서버 재시작 필요 없음 -->
+
+    <p>
+        <a href="/about">소개 페이지 (HTML)</a> |
+        <a href="/about/json">소개 (JSON)</a> |
+        <a href="/contact">연락처 (JSON)</a>
+    </p>
+
+    <h2>오늘의 메모</h2>
+    <a href="/about">소개 페이지로 이동</a>    <!-- main.py의 /about이 실행되어 about.html 화면이 나옴 -->
+
+    <ul>    <!-- 순서 없는 목록(unordered list). 번호가 붙는 목록은 ol(ordered list) -->
+        <li>FastAPI 실습 과제 마무리하기</li>
+        <li>Jinja2 템플릿 문법 복습하기</li>
+    </ul>
+</body>
+</html>

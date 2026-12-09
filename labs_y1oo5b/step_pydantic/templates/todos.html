@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>할 일 목록</title>
+  <style>
+    body { font-family: "Malgun Gothic", sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #f3f3f3; }
+    .done { color: #999; text-decoration: line-through; }
+  </style>
+</head>
+<body>
+  <h2>할 일 목록 ({{ rows|length }}개)</h2>
+
+  {% if rows %}
+  <table>
+    <tr><th>번호</th><th>할 일</th><th>우선순위</th><th>완료</th></tr>
+    {% for todo_id, todo in rows %}
+    <tr>
+      <td>{{ todo_id }}</td>
+      <td class="{{ 'done' if todo.done else '' }}">{{ todo.task }}</td>
+      <td>{{ todo.priority }}</td>
+      <td>{{ '✔' if todo.done else '' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <p>등록된 할 일이 없습니다. <a href="/docs">/docs</a>에서 POST /todos/ 로 추가해 보세요.</p>
+  {% endif %}
+</body>
+</html>
