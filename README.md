@@ -10,8 +10,8 @@
 
 | 폴더 | 실습 내용 |
 |---|---|
-| labs_y1oo5b/step_start | • `/`는 Jinja2 템플릿 `home.html`, `/about`은 `about.html`에 소개 문장을 넘겨 HTML 화면으로<br>• `/about/json`, `/contact`는 dict를 돌려줘 JSON으로<br>• `home.html`에 소제목, 링크, 목록 추가 |
-| labs_y1oo5b/step_pydantic | • `BaseModel`로 요청 바디 검사: 메모 등록, 회원가입(비밀번호 빼고 응답), 주문 금액 계산, 메모 수정<br>• 할 일 등록, 목록(`skip`, `limit`), 상세, 수정, 삭제<br>• `/todos/page`: 할 일 목록을 Jinja2 표로 |
+| step_start | • `/`는 Jinja2 템플릿 `home.html`, `/about`은 `about.html`에 소개 문장을 넘겨 HTML 화면으로<br>• `/about/json`, `/contact`는 dict를 돌려줘 JSON으로<br>• `home.html`에 소제목, 링크, 목록 추가 |
+| step_pydantic | • `BaseModel`로 요청 바디 검사: 메모 등록, 회원가입(비밀번호 빼고 응답), 주문 금액 계산, 메모 수정<br>• 할 일 등록, 목록(`skip`, `limit`), 상세, 수정, 삭제<br>• `/todos/page`: 할 일 목록을 Jinja2 표로 |
 
 step_routing은 실습 코드 없이 라우팅 예시만 있는 단계라 따로 폴더를 두지 않음. 라우팅은 step_start에서 직접 짬.
 
@@ -158,10 +158,10 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 
-cd labs_y1oo5b\step_start
+cd step_start
 uvicorn main:app --reload        # 또는 python main.py
 
-cd labs_y1oo5b\step_pydantic
+cd step_pydantic
 uvicorn main:app --reload
 ```
 
